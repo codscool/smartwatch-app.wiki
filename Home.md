@@ -1,7 +1,7 @@
-### Általános JavaScript
+## Általános JavaScript
 Ide mehetne mindenfél JavaScript úgy általánosságban, pl. Promise, async-await
 
-### Frontend
+## Frontend
 Ide főleg React-al kapcsolatban felmerülő topic-ok kellenének.
 
 ## Backend
